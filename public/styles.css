@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(135deg, #0B192C 0%, #1E3E62 50%, #0B192C 100%);
+    color: #FF6500;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: linear-gradient(180deg, #1E3E62 0%, #0f2744 100%);
+    border: 1px solid rgba(206, 187, 174, 0.2);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,101,0,0.1);
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 800px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.container-wide {
+    max-width: 1000px;
+}
+
+.back-btn {
+    display: inline-block;
+    color: #FF6500;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.back-btn:hover {
+    color: #EB3678;
+}
+
+.league-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.league-header img {
+    width: 48px;
+}
+
+.standings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    color: #e2e8f0;
+}
+
+.standings-table thead th {
+    color: #FF6500;
+    padding: 0.6rem 0.5rem;
+    border-bottom: 1px solid rgba(255, 101, 0, 0.3);
+    text-align: center;
+    font-weight: 600;
+}
+
+.standings-table tbody tr {
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: background 0.2s;
+}
+
+.standings-table tbody tr:hover {
+    background: rgba(255, 101, 0, 0.07);
+}
+
+.standings-table td {
+    padding: 0.6rem 0.5rem;
+    text-align: center;
+}
+
+.team-name {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: left !important;
+}
+
+.team-name img {
+    height: 25px;
+}
+
+.points {
+    color: #FF6500;
+    font-weight: 700;
+}
+
+.form span {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: center;
+    margin: 0 1px;
+}
+
+.form-W { background: #166534; color: #4ade80; }
+.form-D { background: #6aa103; color: #fbbf24; }
+.form-L { background: #7f1d1d; color: #f87171; }
